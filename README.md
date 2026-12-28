@@ -49,3 +49,16 @@ handles CAPTCHAs/OTPs/logins on your behalf; you review the morning report and a
 ## License
 
 MIT — use and adapt freely.
+
+## Antigravity version
+
+Install for all projects (macOS / Linux), from the repo root:
+
+```bash
+mkdir -p ~/.gemini/config/skills/job-skill
+cp antigravity/SKILL.md ~/.gemini/config/skills/job-skill/SKILL.md
+```
+
+Restart Antigravity, then run `/job-skill help`.
+
+The root `SKILL.md` is for Claude. `antigravity/SKILL.md` is adapted for Antigravity.

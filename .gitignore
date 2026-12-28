@@ -1,2 +1,9 @@
 .DS_Store
 *.tmp
+
+job-search/
+*.docx
+*.pdf
+*.xlsx
+*.zip
+.DS_Store
